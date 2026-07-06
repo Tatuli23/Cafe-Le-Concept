@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafe Le Concept — Specialty Coffee &amp; Breakfast in Sololaki, Tbilisi</title>
+  <meta name="description" content="Cozy specialty coffee shop in Sololaki, Tbilisi. All-day breakfast, eggs Benedict, syrniki, matcha & fresh croissants. Find us 5 min from Freedom Square.">
+
+  <meta property="og:title" content="Cafe Le Concept — Specialty Coffee & Breakfast in Sololaki, Tbilisi">
+  <meta property="og:description" content="Cozy specialty coffee shop in Sololaki, Tbilisi. All-day breakfast, eggs Benedict, syrniki, matcha & fresh croissants.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Cafe Le Concept",
+    "description": "Cozy specialty coffee shop and all-day breakfast café in Sololaki, Tbilisi.",
+    "servesCuisine": ["Breakfast", "Brunch", "Coffee", "Pastry"],
+    "priceRange": "₾₾",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Sololaki",
+      "addressLocality": "Tbilisi",
+      "addressCountry": "GE"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "09:00",
+      "closes": "20:00"
+    },
+    "hasMenu": "menu.html"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Cafe <span>Le Concept</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="menu.html">Menu</a>
+          <a href="#about">About</a>
+          <a href="#visit">Visit Us</a>
+        </div>
+        <!-- TODO: replace href with your Google Maps deep link -->
+        <a href="https://maps.google.com/?q=Cafe+Le+Concept+Sololaki+Tbilisi" class="btn btn-primary" target="_blank" rel="noopener">Find Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <img class="hero-bg" src="images/hero.svg" alt="Cozy interior of Cafe Le Concept, specialty coffee shop in Sololaki, Tbilisi" fetchpriority="high">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <!-- "Right Now" status — update the text daily, takes 10 seconds -->
+      <span class="hero-status">☀️ Open now · quiet — good time for breakfast</span>
+      <h1>Slow mornings, done right.</h1>
+      <p>Specialty coffee, warm croissants, and the kind of breakfast worth waking up for — in the heart of Sololaki, Tbilisi's most charming old neighborhood.</p>
+      <div class="hero-ctas">
+        <a href="menu.html" class="btn btn-primary">See the Menu</a>
+        <a href="https://maps.google.com/?q=Cafe+Le+Concept+Sololaki+Tbilisi" class="btn btn-light" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SIGNATURE HIGHLIGHTS ============ -->
+  <section id="highlights">
+    <div class="container">
+      <span class="section-kicker">What we're known for</span>
+      <h2>Four reasons to cross town</h2>
+      <div class="cards-grid">
+        <div class="card fade-in">
+          <div class="emoji">☕</div>
+          <h3>Specialty Coffee</h3>
+          <p>Beans we actually care about, dialed in every morning. Flat whites, filters, and espresso pulled properly.</p>
+        </div>
+        <div class="card fade-in">
+          <div class="emoji">🍵</div>
+          <h3>Matcha, Done Properly</h3>
+          <p>Ceremonial-grade matcha whisked to order — iced, hot, or with oat milk. The green cup all over your feed.</p>
+        </div>
+        <div class="card fade-in">
+          <div class="emoji">🥐</div>
+          <h3>Croissants &amp; Pastry</h3>
+          <p>Baked fresh, layered, buttery. Best eaten warm, ideally within arm's reach of a cappuccino.</p>
+        </div>
+        <div class="card fade-in">
+          <div class="emoji">🍳</div>
+          <h3>Breakfast All Day</h3>
+          <p>Eggs Benedict, fluffy syrniki, and slow-morning plates served until close. Breakfast isn't a time here — it's a mood.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU PREVIEW ============ -->
+  <section id="menu" class="alt-bg">
+    <div class="container">
+      <span class="section-kicker">The menu</span>
+      <h2>All-day breakfast in Tbilisi</h2>
+      <p class="section-intro">Cooked when you order it, never before. Here's what people cross town for.</p>
+
+      <div class="menu-grid">
+        <article class="menu-item featured fade-in">
+          <img src="images/benedict.svg" alt="Eggs Benedict breakfast at Cafe Le Concept, Sololaki Tbilisi">
+          <div class="menu-item-body">
+            <div class="menu-item-head">
+              <h3>Eggs Benedict</h3><span class="price">26 ₾</span>
+            </div>
+            <p>Two poached eggs on toasted brioche, silky hollandaise, your choice of salmon or bacon. Rich, indulgent, and made to order — this is the dish people come back for.</p>
+          </div>
+        </article>
+
+        <article class="menu-item fade-in">
+          <img src="images/syrniki.svg" alt="Syrniki cottage cheese pancakes at Cafe Le Concept, Tbilisi">
+          <div class="menu-item-body">
+            <div class="menu-item-head">
+              <h3>Syrniki</h3><span class="price">19 ₾</span>
+            </div>
+            <p>Golden cottage cheese pancakes, pan-fried and served with sour cream and berry compote. Cozy, slightly sweet, and very hard to share.</p>
+          </div>
+        </article>
+
+        <article class="menu-item fade-in">
+          <img src="images/matcha.svg" alt="Ceremonial matcha latte at Cafe Le Concept, Sololaki Tbilisi">
+          <div class="menu-item-body">
+            <div class="menu-item-head">
+              <h3>Matcha Latte</h3><span class="price">15 ₾</span>
+            </div>
+            <p>Ceremonial-grade matcha whisked with steamed milk of your choice. Smooth, earthy, zero bitterness. Also comes iced.</p>
+          </div>
+        </article>
+
+        <article class="menu-item fade-in">
+          <img src="images/avocado.svg" alt="Avocado toast with poached egg at Cafe Le Concept, Tbilisi">
+          <div class="menu-item-body">
+            <div class="menu-item-head">
+              <h3>Avocado Toast</h3><span class="price">22 ₾</span>
+            </div>
+            <p>Smashed avocado on sourdough with poached egg, chili flakes, and microgreens. Fresh, generous, and yes — it photographs well.</p>
+          </div>
+        </article>
+
+        <article class="menu-item fade-in">
+          <img src="images/flatwhite.svg" alt="Flat white specialty coffee at Cafe Le Concept, Sololaki">
+          <div class="menu-item-body">
+            <div class="menu-item-head">
+              <h3>Flat White</h3><span class="price">11 ₾</span>
+            </div>
+            <p>Double shot of our house espresso with velvety microfoam. Small on purpose — that's what makes it a flat white.</p>
+          </div>
+        </article>
+
+        <article class="menu-item fade-in">
+          <img src="images/croissant.svg" alt="Fresh butter croissant at Cafe Le Concept, Tbilisi">
+          <div class="menu-item-body">
+            <div class="menu-item-head">
+              <h3>Butter Croissant</h3><span class="price">9 ₾</span>
+            </div>
+            <p>Baked in-house, deeply flaky, unapologetically buttery. Pairs with everything on this menu.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="honesty-note fade-in">
+        <span>📷</span>
+        <span><strong>What you see is what arrives.</strong> Every photo on this menu is the actual dish, shot on our tables, exactly as it's served.</span>
+      </div>
+
+      <div class="menu-cta">
+        <a href="menu.html" class="btn btn-outline">See Full Menu →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <div class="container about-grid">
+      <div class="about-text fade-in">
+        <span class="section-kicker">Our story</span>
+        <h2>A small café with a big idea.</h2>
+        <p>Cafe Le Concept started with a simple thought: Tbilisi's most beautiful neighborhood deserved a café to match. So we found a cozy corner in Sololaki, filled it with good light, good music, and a coffee machine we treat like family — and opened our doors.</p>
+        <p>Everything here is made with intention. Our coffee is specialty-grade and dialed in daily. Our croissants are baked fresh, our matcha is whisked to order, and our breakfast plates are cooked when you order them — never before.</p>
+        <p>We're a small team, and we like it that way. It means we remember your order, your dog's name, and exactly how you take your flat white.</p>
+        <p><strong>Whether you're a traveler on your first morning in Georgia, a nomad hunting for a workspace with soul, or a neighbor who just needs a really good coffee — pull up a chair. You're exactly where you're supposed to be.</strong></p>
+      </div>
+      <div class="about-img fade-in">
+        <img src="images/interior.svg" alt="Warm, plant-filled interior of Cafe Le Concept in Sololaki, one of the best cafes in Tbilisi">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="alt-bg" style="padding-bottom: 60px;">
+    <div class="container">
+      <span class="section-kicker">The experience</span>
+      <h2>Come for the coffee, stay for the light</h2>
+      <p class="section-intro">A small café — 24 seats. Mornings fill up; come early or come twice.</p>
+    </div>
+    <div class="gallery-strip">
+      <img src="images/gallery-1.svg" alt="Latte art on specialty coffee at Cafe Le Concept, Tbilisi">
+      <img src="images/gallery-2.svg" alt="Sunny window seat at Cafe Le Concept, Sololaki">
+      <img src="images/gallery-3.svg" alt="Fresh croissants and pastry at Cafe Le Concept, Tbilisi">
+      <img src="images/gallery-4.svg" alt="Iced matcha latte at Cafe Le Concept, Sololaki Tbilisi">
+      <img src="images/gallery-5.svg" alt="Friendly baristas at Cafe Le Concept, Tbilisi">
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section id="reviews">
+    <div class="container">
+      <span class="section-kicker">Kind words</span>
+      <h2>What our guests say</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial fade-in">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>"Found this place on my second day in Tbilisi and came back every morning after. The eggs Benedict is the best I've had outside of home, and the staff genuinely made my trip better."</blockquote>
+          <cite>Emma, visiting from London</cite>
+        </div>
+        <div class="testimonial fade-in">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>"As someone who works remotely, I'm picky about cafés. Great coffee, reliable Wi-Fi, and nobody rushes you out. This is my Tbilisi office now."</blockquote>
+          <cite>Daniel, digital nomad</cite>
+        </div>
+        <div class="testimonial fade-in">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <blockquote>"The matcha is the real deal and the syrniki taste like my grandmother's, but prettier. The whole place feels like a warm hug."</blockquote>
+          <cite>Nino, Tbilisi local</cite>
+        </div>
+      </div>
+      <!-- TODO: replace # with your Google Maps reviews link -->
+      <p class="google-badge">★ 4.8 on Google — <a href="https://maps.google.com/?q=Cafe+Le+Concept+Sololaki+Tbilisi" target="_blank" rel="noopener">read all reviews →</a></p>
+    </div>
+  </section>
+
+  <!-- ============ VISIT US ============ -->
+  <section id="visit" class="alt-bg">
+    <div class="container visit-grid">
+      <div class="fade-in">
+        <span class="section-kicker">Find us</span>
+        <h2>Come find us in Sololaki.</h2>
+        <p class="section-intro">We're tucked into one of Tbilisi's most beautiful old streets — five minutes from Freedom Square, a world away from the rush.</p>
+        <ul class="visit-details">
+          <!-- TODO: replace with your exact street address (English + Georgian) -->
+          <li><span class="icon">📍</span><span>[Street address], Sololaki, Tbilisi<br>სოლოლაკი, თბილისი</span></li>
+          <li><span class="icon">🕐</span><span>Open daily · 9:00 – 20:00</span></li>
+          <!-- TODO: replace with your real phone number -->
+          <li><span class="icon">📞</span><span><a href="tel:+995000000000" style="color: inherit;">+995 000 000 000</a></span></li>
+        </ul>
+        <a href="https://maps.google.com/?q=Cafe+Le+Concept+Sololaki+Tbilisi" class="btn btn-primary" target="_blank" rel="noopener">Get Directions</a>
+        <!-- Simple reservation via WhatsApp — replace the number. Remove if not using. -->
+        <a href="https://wa.me/995000000000?text=Hi!%20I'd%20like%20a%20table%20for%20__%20people%20at%20__" class="btn btn-outline" style="margin-left: 10px;" target="_blank" rel="noopener">Reserve a Table</a>
+      </div>
+      <div class="fade-in">
+        <!-- TODO: replace src with your café's actual Google Maps embed code
+             (Google Maps → your business → Share → Embed a map) -->
+        <iframe class="map-embed" src="https://www.google.com/maps?q=Sololaki,+Tbilisi&output=embed" loading="lazy" title="Map showing Cafe Le Concept location in Sololaki, Tbilisi" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INSTAGRAM ============ -->
+  <section id="instagram">
+    <div class="container">
+      <span class="section-kicker">@cafeleconcept</span>
+      <h2>Fresh from the feed</h2>
+      <div class="insta-grid">
+        <!-- TODO: replace placeholders with your 6 latest Instagram photos,
+             each linking to the post or your profile -->
+        <a href="https://instagram.com/" target="_blank" rel="noopener"><img src="images/insta-1.svg" alt="Cafe Le Concept on Instagram — coffee"></a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener"><img src="images/insta-2.svg" alt="Cafe Le Concept on Instagram — matcha"></a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener"><img src="images/insta-3.svg" alt="Cafe Le Concept on Instagram — croissant"></a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener"><img src="images/insta-4.svg" alt="Cafe Le Concept on Instagram — breakfast"></a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener"><img src="images/insta-5.svg" alt="Cafe Le Concept on Instagram — syrniki"></a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener"><img src="images/insta-6.svg" alt="Cafe Le Concept on Instagram — interior"></a>
+      </div>
+      <div class="insta-cta">
+        <a href="https://instagram.com/" class="btn btn-outline" target="_blank" rel="noopener">Follow us on Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">Cafe Le Concept</div>
+          <p>Specialty coffee &amp; all-day breakfast in Sololaki — five minutes from Freedom Square, Tbilisi.</p>
+        </div>
+        <div>
+          <h3>Visit</h3>
+          <p>[Street address]<br>Sololaki, Tbilisi<br>Open daily · 9:00 – 20:00</p>
+          <p><a href="https://maps.google.com/?q=Cafe+Le+Concept+Sololaki+Tbilisi" target="_blank" rel="noopener">Open in Google Maps →</a></p>
+        </div>
+        <div>
+          <h3>Say hello</h3>
+          <p><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a><br>
+             <a href="tel:+995000000000">+995 000 000 000</a><br>
+             <a href="menu.html">Full menu</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Cafe Le Concept · Sololaki, Tbilisi, Georgia</div>
+    </div>
+  </footer>
+
+  <!-- ============ STICKY MOBILE BAR ============ -->
+  <nav class="mobile-bar" aria-label="Quick actions">
+    <a href="https://maps.google.com/?q=Cafe+Le+Concept+Sololaki+Tbilisi" class="btn btn-primary" target="_blank" rel="noopener">📍 Directions</a>
+    <a href="menu.html" class="btn btn-outline">☰ Menu</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
